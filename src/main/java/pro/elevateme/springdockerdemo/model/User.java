@@ -1,4 +1,4 @@
-package model;
+package pro.elevateme.springdockerdemo.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

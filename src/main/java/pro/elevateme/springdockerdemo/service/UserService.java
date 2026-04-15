@@ -1,8 +1,8 @@
-package service;
+package pro.elevateme.springdockerdemo.service;
 
-import model.User;
 import org.springframework.stereotype.Service;
-import repository.UserRepository;
+import pro.elevateme.springdockerdemo.model.User;
+import pro.elevateme.springdockerdemo.repository.UserRepository;
 
 import java.util.List;
 

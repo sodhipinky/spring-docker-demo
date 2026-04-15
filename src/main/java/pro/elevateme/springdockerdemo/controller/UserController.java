@@ -1,8 +1,8 @@
-package controller;
+package pro.elevateme.springdockerdemo.controller;
 
-import model.User;
 import org.springframework.web.bind.annotation.*;
-import service.UserService;
+import pro.elevateme.springdockerdemo.model.User;
+import pro.elevateme.springdockerdemo.service.UserService;
 
 import java.util.List;
 
